@@ -4,4 +4,4 @@ haskell-jp/anntenna リポジトリに `hacktoberfest` topic を付けました�
 
 機能追加・改修はもちろん、haskell-jp/antenna では [Haskell Antenna で列挙されるサイト](https://haskell.jp/antenna/sites)も募集してます。
 
-列挙されるサイトの追加も [README に書いてある方法](https://github.com/haskell-jp/antenna#サイトの追加方法)で PR をお願いします。
+列挙されるWebサイト(Haskellに関する記事を投稿している)の追加も [README に書いてある方法](https://github.com/haskell-jp/antenna#サイトの追加方法)で PR をお願いします。
